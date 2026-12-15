@@ -1,0 +1,5 @@
+.env
+audio_cache/
+temp_uploads/
+__pycache__/
+*.mp3
